@@ -1,6 +1,6 @@
 # Hi, I'm Izhar Ul Haq 👋
 
-I'm a Software Engineering student focused on Full Stack Development and Artificial Intelligence & Machine Learning. I enjoy building software solutions and working on technology-driven projects.
+Software Engineering student focused on Full Stack Development. Artificial Intelligence & Machine Learning, developing software solutions and technology-driven projects.
 
 ## Skills & Technologies
 
