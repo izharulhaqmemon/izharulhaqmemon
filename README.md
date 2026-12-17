@@ -1,23 +1,21 @@
-# Hi, I'm Izhar Ul Haq 👋
+Hi, I'm Izhar Ul Haq 👋
 
-Software Engineering student focused on Full Stack Development. Artificial Intelligence & Machine Learning, developing software solutions and technology-driven projects.
+Final-year Software Engineering student at Sir Syed University of Engineering and Technology (SSUET) with full-stack and backend internship experience at 10Pearls and DecodesLab. Focused on building reliable backend services, full-stack web applications, and machine learning solutions.
 
-## Skills & Technologies
+Tech Stack
 
-- **Programming Languages:** Python, Java, JavaScript, SQL
-- **Full Stack Development:** HTML, CSS, React, Node.js, Express.js, MongoDB
-- **AI & Machine Learning:** Data Analysis, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
-- **Tools & Platforms:** Git, GitHub, VS Code, Jupyter Notebook, Google Colab
+• Languages: Java, Python, JavaScript, SQL
+• Frameworks & Databases: Spring Boot, React, REST APIs, PostgreSQL, SQL Server, MongoDB
+• Fundamentals & Tools: OOP, DSA, DBMS, Git, JUnit, Postman, SonarQube
+• AI/ML: Scikit-learn, Pandas, NumPy, Matplotlib
 
-## Featured Projects
+Featured Projects
 
-- **Predictive Maintenance System**  
-  AI-based solution for predicting equipment failures using Machine Learning.
+• Contact Management System — Full-stack contact management application built with Java, Spring Boot, React, and SQL Server during my 10Pearls internship.
+• SplitLedger — Spring Boot backend service to track group expenses, balances, and debt settlements with exact split logic and idempotent writes.
+• Industrial Equipment Failure Analysis & Prediction — Predictive maintenance ML system analyzing 10,000+ equipment records to classify failure risks.
+• TalashNow — Lost & Found Platform — Full-stack web platform for reporting, searching, and claiming lost items using Spring Boot and MongoDB.
 
-- **TalashNow – Lost & Found Platform**  
-  Full Stack web platform for managing lost and found items.
+Connect With Me
 
-## Connect With Me
-
-- LinkedIn: linkedin.com/in/izharulhaqofficial
-- Email: izharu612@gmail.com
+• Email: izharulhaq.dev@gmail.com
