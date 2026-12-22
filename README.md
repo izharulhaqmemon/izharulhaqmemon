@@ -1,6 +1,6 @@
 # Hi, I'm Izhar Ul Haq 👋
 
-Final-year Software Engineering student at **Sir Syed University of Engineering and Technology (SSUET)** with full-stack and backend internship experience at **10Pearls** and **DecodesLab**. Focused on building reliable backend services, full-stack web applications, and machine learning solutions.
+Final-year Software Engineering student at **Sir Syed University of Engineering and Technology (SSUET)** with full-stack internship experience at **10Pearls** Focused on building reliable backend services, full-stack web applications, and machine learning solutions.
 
 ---
 
